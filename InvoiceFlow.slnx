@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/InvoiceFlow.Api/InvoiceFlow.Api.csproj" />
+    <Project Path="src/InvoiceFlow.Application/InvoiceFlow.Application.csproj" />
+    <Project Path="src/InvoiceFlow.Domain/InvoiceFlow.Domain.csproj" />
+    <Project Path="src/InvoiceFlow.Infrastructure/InvoiceFlow.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/InvoiceFlow.ApiTests/InvoiceFlow.ApiTests.csproj" />
+    <Project Path="tests/InvoiceFlow.UnitTests/InvoiceFlow.UnitTests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,41 @@
+# Build outputs
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.userprefs
+
+# .NET
+*.dll
+*.exe
+*.pdb
+*.cache
+project.lock.json
+
+# Test output
+TestResults/
+*.trx
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# Local configuration and secrets
+appsettings.*.json
+!appsettings.json
+*.env
+.env*
+
+# OS files
+.DS_Store
+Thumbs.db
